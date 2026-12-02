@@ -1,0 +1,66 @@
+<<<<<<< HEAD
+=======
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: rgb(26, 26, 26);
+    width: 100%;
+    height: 52px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 0 20px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+/* Logo */
+.logo{
+    color: rgb(248 166 212);
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+nav {
+    margin-left: 80px;
+    gap: 12px;
+    display: flex;
+    align-items: center;
+}
+nav a{
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+nav a:hover{
+    color: rgb(248 166 212);
+}
+/* Social Media */
+.social{
+    display: flex;
+    gap: 12px;
+    margin-left: auto;
+}
+.social a {
+    color: rgb(24, 119, 242);
+    font-size: 14px;
+    text-decoration: none;
+}
+.social a:hover {
+    color: rgb(248 166 212);
+}
+>>>>>>> 65f0171c63664b0f26b39180233899b34a53da1e
