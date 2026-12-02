@@ -47,3 +47,17 @@ nav a{
 nav a:hover{
     color: rgb(248 166 212);
 }
+/* Social Media */
+.social{
+    display: flex;
+    gap: 12px;
+    margin-left: auto;
+}
+.social a {
+    color: rgb(24, 119, 242);
+    font-size: 14px;
+    text-decoration: none;
+}
+.social a:hover {
+    color: rgb(248 166 212);
+}
