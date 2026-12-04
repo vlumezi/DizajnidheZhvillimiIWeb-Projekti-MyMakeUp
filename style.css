@@ -4,10 +4,10 @@
     padding: 0;
 }
 body{
-    font-family: Arial, sans-serif;
+    font-family: "Segoe UI", Arial, sans-serif;
     background: #1a1a1a;
     color: #eeeeee;
-    line-height: 1.6;   /*hapsira mes rreshtave*/
+    line-height: 26px;   /*hapsira mes rreshtave*/
 }
 a {
     color: inherit;
@@ -16,9 +16,12 @@ a {
 img {
     max-width: 100%;
     display: block;
-}
+} 
 h1, h2, h3 {
     color: #f8a5d2;
+}
+li {
+    list-style: none;
 }
 
 /* Menuja */
@@ -32,17 +35,17 @@ h1, h2, h3 {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 18px 25px;
+    padding: 16px 20px;
 }
 .logo {
     color: #f8a5d2;
-    font-size: 26px;
-    font-weight: bold;
+    font-size: 1.4rem;
+    font-weight: 700;
 }
 .nav-links {
     display: flex;
-    gap: 16px;
-    list-style: none;
+    gap: 14px;
+    font-size: 0.85rem;
 }
 .nav-links a:hover {
     color: #f8a5d2;
@@ -56,142 +59,137 @@ h1, h2, h3 {
     font-size: 26px;
     cursor: pointer;
 }
-/* Butoni */
-.btn {
-    display: inline-block;
-    background: #f8a5d2;
-    color: #111111;
-    font-weight: bold;
-    padding: 10px 20px;
-    border: 0;
-    border-radius: 30px;
-    cursor: pointer;
+.socials{
+    display: flex;
+    gap: 12px;
+    color: #f8a5d2;
 }
-.btn:hover {
-    opacity: 0.8;
-}
-
 /* Register */
 
-.pjesa-kryesore{
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 5%;
-    padding: 8% 5% 3%;
-    background-color: rgb(36, 35, 35);
-}
-.pershkrimi h2 {
-    color: rgb(248 166 212);
-    margin-bottom: 4%;
-    font-size: 180%;
-}
-.pershkrimi p {
-    color: white;
-    line-height: 1.5;
-    font-size: 110%;
-}
-/* Forma */
 .forma {
-    width: 40%;
-    background-color: rgb(26 26 26);
-    padding: 3%;
-    border-radius: 2%;
+    max-width: 460px;
+    width: 100%;
+    margin: 40px auto;
+    background: #222;
+    padding: 30px;
+    border-radius: 12px;
 }
 .forma h1 {
-    color: rgb(248 166 212);
     text-align: center;
-        margin-bottom: 5%;
+    margin: 20px 0 40px 0;
 }
 
-/* Inputet */
-.pjesa-kryesore{
+/* Forma */
+form {
     display: flex;
     flex-direction: column;
-    gap: 2%;
-    margin-bottom: 4%;
+    gap: 14px;
+}
+.grupi {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
 }
 .grupi label,
-.grupi p {
-    color: white;
+.kushtet label {
+    font-size: 0.9rem;
+    color: #eee;
 }
 .grupi input[type="text"],
 .grupi input[type="email"],
 .grupi input[type="password"],
 .grupi select {
     width: 100%;
-    padding: 3%;
-    background-color: rgb(18, 18, 18);
-    color: white;
-    border: 1px solid #555;
-    border-radius: 2%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background: #2c2c2c;
+    color: #fff;
+    font: inherit;
 }
 .grupi input:focus,
 .grupi select:focus {
     outline: none;
-    border-color: rgb(248, 166, 212)
+    border-color: #f8a5d2;
 }
 
-/* Gjinia dhe kushtet */
-.grupi input[type="radio"],
-.grupi input[type="checkbox"] {
-    accent-color: rgb(248, 166, 212);
+/* Gjinia */
+
+.radio-group {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
 }
+.radio-group span {
+    width: 100%;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Fjalkalimi */
+
+.pass {
+    display: flex;
+    gap: 8px;
+}
+.pass input {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Kushtet */
 
 .kushtet {
     display: flex;
     align-items: center;
-    gap: 2%;
+    gap: 10px;
+}
+.kushtet input {
+    accent-color: #f8a5d2;
+}
+.kushtet label {
+    margin: 0;
 }
 
-/* Butonat */
-.shfaq-fjalekalimin {
-    padding: 2%;
-    background-color: rgb(18, 18, 18);
-    color: rgb(248, 166, 212);
-    border: 1px solid #555;
-    cursor: pointer;
-}
+/* Butoni */
 .butoni {
     width: 100%;
-    padding: 3%;
-    background-color: rgb(248, 166, 212);
-    color: rgb(26, 26, 26);
+    padding: 10px 20px;
+    background: #f8a5d2;
+    color: #111;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
     border: none;
-    border-radius: 2%;
+    border-radius: 30px;
     cursor: pointer;
-    font-weight: bold;
 }
 
-.butoni {
-    width: 100%;
-    padding: 3%;
-    background-color: rgb(248, 166, 212);
-    color: rgb(26, 26, 26);
-    border: none;
-    border-radius: 2%;
-    cursor: pointer;
-    font-weight: bold;
-}
-.butoni :hover {
-    background-color: white;
+.butoni:hover {
+    background: #ff5fb0;
 }
 
 /* Mesazhi */
 .mesazhi {
-    color: rgb(248, 166, 212);
     text-align: center;
-    margin-top: 3%;
+    margin-top: 10px;
+    font-weight: 700;
 }
+
+/* Hyrja */
 
 .hyrja {
-    color: white;
     text-align: center;
-    margin-top: 4%;
+    margin-top: 14px;
+    font-size: 0.9rem;
 }
-
 .hyrja a {
-    color: rgb(248, 166, 212);
-    text-decoration: none;
+    color: #f8a5d2;
+    text-decoration: underline;
 }

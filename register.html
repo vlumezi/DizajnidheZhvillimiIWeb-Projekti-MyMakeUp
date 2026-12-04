@@ -25,13 +25,8 @@
         </nav>
     </header>
     <main class="pjesa-kryesore">
-        <aside class="pershkrimi">
-            <h2>Bashkohu me BeautyGlow</h2>
-            <p>Krijo llogarinë dhe merr oferta ekskluzive, këshilla për kujdesin e lëkurës dhe lajme për produktet e reja.</p>
-        </aside>
-
         <section class="forma">
-            <h1>Krijo llogari</h1>
+            <h1>Regjistrohu</h1>
             <form id="registerForm">
                 <div class="grupi">
                     <label for="name">Emri dhe mbiemri</label>
@@ -57,48 +52,41 @@
                 </div>
 
                 <div class="grupi">
-                   <p>Gjinia</p>
+                    <label for="skin">Lloji i lekures</label>
+                    <select name="skin" id="skin">
+                        <option value="Normale">Normale</option>
+                        <option value="E thate">E thate</option>
+                        <option value="Yndyrore">Yndyrore</option>
+                        <option value="Mikse">Mikse</option>
+                    </select>
+                </div>
 
-                   <label>
-                    <input type="radio" name="gender" value="Femer" required>
-                    Femer
-                   </label>
-
-                   <label>
-                    <input type="radio" name="gender" value="Mashkull" required>
-                    Mashkull
-                   </label>
-
-                   <label>
-                    <input type="radio" name="gender" value="Tjeter" required>
-                    Tjeter
-                   </label>
+                <div class="grupi">
+                    <label><input type="radio" name="gender" value="Femer" required>Femer</label>
+                    <label><input type="radio" name="gender" value="Mashkull" required>Mashkull</label>
+                    <label><input type="radio" name="gender" value="Tjeter" required>Tjeter</label>
                 </div>
 
                 <div class="grupi">
                     <label for="password">Fjalkalimi</label>
+                    <div class="pass">
                     <input type="password" id="password" name="password" placeholder="Shkruaj Fjalekalimin" required minlength="6">
-
-                    <button type="button" class="shfaq-fjalkamilin" data-target="password">
-                        <i class="fa-solid fa-eye"></i>
-                    </button>
+                    </div>
                 </div>
                 <div class="grupi">
                     <div class="kushtet">
-                        <input type="checkbox" id="terms" required>
                         <label for="terms">I pranoj kushtet e perdorimit</label>
+                        <input type="checkbox" id="terms" required>
+                    </button>
                     </div>
                 </div>
-                <button type="submit" class="butoni">
-                Regjistrohu
-                </button>
+
+                <button type="submit" class="butoni">Regjistrohu</button>
                 <p id="formMesazhi" class="mesazhi"></p>
-            </form>
-            <p class="hyrja">Ke llogari?
-                <a href="login.html">Hyr ketu</a>
-            </p>
-        </section>
-    </main>
+                </form>
+                <p class="hyrja">Ke llogari? <a href="login.html">Hyr ketu!</a></p>
+            </section>
+        </main>
 <script src="register.js"></script>
 </body>
 </html>
