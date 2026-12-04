@@ -1,69 +1,75 @@
-
 * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
-body {
+body{
     font-family: Arial, sans-serif;
+    background: #1a1a1a;
+    color: #eeeeee;
+    line-height: 1.6;   /*hapsira mes rreshtave*/
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+img {
+    max-width: 100%;
+    display: block;
+}
+h1, h2, h3 {
+    color: #f8a5d2;
 }
 
-header {
-    background-color: rgb(26, 26, 26);
-    width: 100%;
-    height: 52px;
-    position: fixed;
+/* Menuja */
+.site-header {
+    position: sticky;
     top: 0;
-    left: 0;
-    padding: 0 20px;
+    z-index: 10;
+    background: #141414;
 }
-
-.menu {
+.nav {
     display: flex;
     align-items: center;
-    height: 100%;
+    justify-content: space-between;
+    padding: 18px 25px;
 }
-/* Logo */
-.logo{
-    color: rgb(248 166 212);
+.logo {
+    color: #f8a5d2;
     font-size: 26px;
     font-weight: bold;
-    text-decoration: underline;
 }
-
-nav {
-    margin-left: 80px;
-    gap: 12px;
+.nav-links {
     display: flex;
-    align-items: center;
+    gap: 16px;
+    list-style: none;
 }
-nav a{
-    color: white;
-    font-size: 16px;
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-    gap: 8px;
+.nav-links a:hover {
+    color: #f8a5d2;
 }
-nav a:hover{
-    color: rgb(248 166 212);
+/* Butoni i fshehur*/
+.menu-btn {
+    display: none;
+    background: none;
+    border: 0;
+    color: #f8a5d2;
+    font-size: 26px;
+    cursor: pointer;
 }
-/* Social Media */
-.social{
-    display: flex;
-    gap: 12px;
-    margin-left: auto;
+/* Butoni */
+.btn {
+    display: inline-block;
+    background: #f8a5d2;
+    color: #111111;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
 }
-.social a {
-    color: rgb(24, 119, 242);
-    font-size: 20px;
-    text-decoration: none;
+.btn:hover {
+    opacity: 0.8;
 }
-.social a:hover {
-    color: rgb(248 166 212);
-}
-
-
 
 /* Register */
 
