@@ -38,7 +38,7 @@ nav {
 }
 nav a{
     color: white;
-    font-size: 14px;
+    font-size: 16px;
     text-decoration: none;
     display: flex;
     align-items: center;
@@ -55,9 +55,135 @@ nav a:hover{
 }
 .social a {
     color: rgb(24, 119, 242);
-    font-size: 14px;
+    font-size: 20px;
     text-decoration: none;
 }
 .social a:hover {
     color: rgb(248 166 212);
+}
+
+
+/* Register */
+
+.pjesa-kryesore{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    padding: 8% 5% 3%;
+    background-color: rgb(36, 35, 35);
+}
+.pershkrimi h2 {
+    color: rgb(248 166 212);
+    margin-bottom: 4%;
+    font-size: 180%;
+}
+.pershkrimi p {
+    color: white;
+    line-height: 1.5;
+    font-size: 110%;
+}
+/* Forma */
+.forma {
+    width: 40%;
+    background-color: rgb(26 26 26);
+    padding: 3%;
+    border-radius: 2%;
+}
+.forma h1 {
+    color: rgb(248 166 212);
+    text-align: center;
+        margin-bottom: 5%;
+}
+
+/* Inputet */
+.pjesa-kryesore{
+    display: flex;
+    flex-direction: column;
+    gap: 2%;
+    margin-bottom: 4%;
+}
+.grupi label,
+.grupi p {
+    color: white;
+}
+.grupi input[type="text"],
+.grupi input[type="email"],
+.grupi input[type="password"],
+.grupi select {
+    width: 100%;
+    padding: 3%;
+    background-color: rgb(18, 18, 18);
+    color: white;
+    border: 1px solid #555;
+    border-radius: 2%;
+}
+.grupi input:focus,
+.grupi select:focus {
+    outline: none;
+    border-color: rgb(248, 166, 212)
+}
+
+/* Gjinia dhe kushtet */
+.grupi input[type="radio"],
+.grupi input[type="checkbox"] {
+    accent-color: rgb(248, 166, 212);
+}
+
+.kushtet {
+    display: flex;
+    align-items: center;
+    gap: 2%;
+}
+
+/* Butonat */
+.shfaq-fjalekalimin {
+    padding: 2%;
+    background-color: rgb(18, 18, 18);
+    color: rgb(248, 166, 212);
+    border: 1px solid #555;
+    cursor: pointer;
+}
+.butoni {
+    width: 100%;
+    padding: 3%;
+    background-color: rgb(248, 166, 212);
+    color: rgb(26, 26, 26);
+    border: none;
+    border-radius: 2%;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.butoni {
+    width: 100%;
+    padding: 3%;
+    background-color: rgb(248, 166, 212);
+    color: rgb(26, 26, 26);
+    border: none;
+    border-radius: 2%;
+    cursor: pointer;
+    font-weight: bold;
+}
+.butoni :hover {
+    background-color: white;
+}
+
+/* Mesazhi */
+.mesazhi {
+    color: rgb(248, 166, 212);
+    text-align: center;
+    margin-top: 3%;
+}
+
+.hyrja {
+    color: white;
+    text-align: center;
+    margin-top: 4%;
+}
+
+.hyrja a {
+    color: rgb(248, 166, 212);
+    text-decoration: none;
 }
