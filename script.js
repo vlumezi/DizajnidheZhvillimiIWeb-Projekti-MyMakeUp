@@ -1,3 +1,4 @@
+// Register
 document.getElementById('registerForm').addEventListener('submit', (e) => {
     e.preventDefault();
     const mesazhi = document.getElementById('formMesazhi');
