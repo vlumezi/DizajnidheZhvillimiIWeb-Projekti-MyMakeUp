@@ -193,3 +193,41 @@ form {
     color: #f8a5d2;
     text-decoration: underline;
 }
+/* Hero */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 18px;
+    min-height: 500px;
+    padding: 20px;
+    background-image: url(Foto/foto2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-color: #222;
+}
+.hero h1 {
+    color: white;
+    font-size: 58px;
+    text-transform: uppercase;
+}
+.hero p {
+    max-width: 520px;
+}
+.btn {
+    display: inline-block;
+    background-color: #f8a5d2;
+    color: #111;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.btn:hover {
+    background-color: #ff5fb0;
+}
