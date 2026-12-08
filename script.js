@@ -6,4 +6,3 @@ document.getElementById('registerForm').addEventListener('submit', (e) => {
     mesazhi.style.color = '#8be28b';
     e.target.reset();
 });
-//login

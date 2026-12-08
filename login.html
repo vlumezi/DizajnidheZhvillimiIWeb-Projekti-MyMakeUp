@@ -30,30 +30,70 @@
     </nav>
 </header>
     <main class="pjesa-kryesore">
+
         <section class="forma">
-            <h1>Login</h1>
+
+            <h1>Mirësevini përsëri!</h1>
+
+            <p>Kyçu në llogarinë tënde në BeautyGlow.</p>
+
             <form id="loginForm">
+
                 <div class="grupi">
                     <label for="email">Email</label>
-                    <input type="email" id="email" name="email" placeholder="emri@email.com" required>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="emri@email.com"
+                        required>
                 </div>
+
+
                 <div class="grupi">
                     <label for="password">Fjalëkalimi</label>
+
                     <div class="pass">
-                        <input type="password" id="password" name="password" placeholder="Shkruaj fjalëkalimin" required minlength="6">
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Shkruaj fjalëkalimin"
+                            required
+                            minlength="6">
                     </div>
                 </div>
-                <div class="kushtet">
-                    <input type="checkbox" id="remember" name="remember">
-                    <label for="remember">Më mbaj mend</label>
+
+
+                <div class="grupi">
+                    <div class="kushtet">
+
+                        <label for="remember">
+                            Më mbaj mend
+                        </label>
+
+                        <input
+                            type="checkbox"
+                            id="remember"
+                            name="remember">
+
+                    </div>
                 </div>
-                <button type="submit" class="butoni">Hyr</button>
+                <button type="submit" class="butoni">
+                    <i class="fa-solid fa-right-to-bracket"></i>
+                    Hyr
+                </button>
                 <p id="formMesazhi" class="mesazhi"></p>
             </form>
-            <p class="hyrja">Nuk ke llogari? <a href="register.html">Regjistrohu këtu!</a></p>
+            <p class="hyrja">
+                Nuk ke llogari?
+                <a href="register.html">Regjistrohu këtu!</a>
+            </p>
         </section>
     </main>
 <script src="script.js"></script>    
+<script src="login.js"></script>
 </body>
 </html>     
 
