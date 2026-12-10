@@ -32,49 +32,51 @@
         </nav>
     </header>
    <main>
-    <section class="container">
-        <h1 class="section-title">Shop</h1>
+    <section class="container"><br>
+        <h1 class="section-title">Shop</h1><br><br>
         <div class="cards">
             <article class="card">
                 <img src="Foto/fondatina_1.jpg" alt="fondatina">
                 <h3>Fondatinë me Shkëlqim Rrezatues</h3>
                 <p>Një fondatinë e butë dhe rrezatuese për një lëkurë të përsosur.</p>
-                <a href="shop.html" class="btn">View Product</a>
+                <a href="#" class="btn" onclick="hapProdukt(event, 'Fondatinë me Shkëlqim Rrezatues', 'Një fondatinë e butë dhe rrezatuese për një lëkurë të përsosur.', '19.99€', 'Foto/fondatina_1.jpg')">View Product</a>
             </article>
 
             <article class="card">
                 <img src="Foto/buzekuqe.jpeg" alt="lipstick">
                 <h3>Buzëkuq Mat i Përkryer </h3>
                 <p>Buzëkuq mat me qëndrueshmëri të gjatë dhe komod në nuanca të gjalla.</p>
-                <a href="shop.html" class="btn">View Product</a>
-            </article>
+                <a href="#" class="btn" onclick="hapProdukt(event, 'Buzëkuq Mat i Përkryer', 'Buzëkuq mat me qëndrueshmëri të gjatë dhe komod në nuanca të gjalla.', '9.99€', 'Foto/buzekuqe.jpeg')">View Product</a>            </article>
         
             <article class="card">
                 <img src="Foto/paletesysh.jpg" alt="eyeshadow">
                 <h3>Paletë Hijesh për Sy</h3>
                 <p>Ngjyra sysh me pigment të pasur për një aplikim të butë dhe të njëtrajtshëm.</p>
-                <a href="shop.html" class="btn">View Product</a>
+                <a href="#" class="btn" onclick="hapProdukt(event, 'Paletë Hijesh për Sy', 'Ngjyra sysh me pigment të pasur për një aplikim të butë dhe të njëtrajtshëm.', '24.99€', 'Foto/paletesysh.jpg')">View Product</a>
             </article>
         
              <article class="card">
                 <img src="Foto/serum.webp" alt="serum">
                 <h3>Serum për Fytyrë me Shkëlqim</h3>
                 <p>Serum i lehtë për një pamje të rehatshme dhe të shëndetshme.</p>
-                <a href="shop.html" class="btn">View Product</a>
+                <a href="#" class="btn" onclick="hapProdukt(event, 'Serum për Fytyrë me Shkëlqim', 'Serum i lehtë për një pamje të rehatshme dhe të shëndetshme.', '15.99€', 'Foto/serum.webp')">View Product</a>
             </article>           
         </div>
 
-        <aside style="margin-top: 30px">
-            <h2>Kategoritë</h2>
-
-            <div class="cards" style="margin-top: 12px">
-                <a class="card-btn" href="#">Foundations</a>
-                <a class="card-btn" href="#">Lipstick</a>
-                <a class="card-btn" href="#">Eyeshadows</a>
-                <a class="card-btn" href="#">Skincare</a>
+        <div id="produkti" class="product-popup">
+            <div class="product-content">
+                <span onclick="mbyllProdukt()" class="close">&times;</span>
+                <img id="fotoProduktit">
+                <h2 id="emriProduktit"></h2>
+                <p id="pershkrimiProduktit"></p>
+                <h3 id="cmimiProduktit"></h3>
+                 <button class="btn" onclick="mbyllProdukt()">Close</button>
             </div>
-        </aside>
+        </div>
     </section>
    </main>
+<script src="script.js"></script>
+
+
 </body>
 </html>
