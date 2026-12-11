@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeautyGlow | About Us</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header class="site-header">
+        <nav>
+        <div class="nav" aria-label="Menuja kryesore">
+            <!-- Logo -->
+            <a href="index.html" class="logo">BeautyGlow</a>
+            <button class="menu-btn" aria-label="Hap menune"></button>
+              <ul class="nav-links">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="shop.html"><i class="fa-solid fa-shop"></i> Shop</a></li>
+                <li><a href="about.html"><i class="fa-solid fa-users"></i> About Us</a></li>
+                <li><a href="login.html"><i class="fa-solid fa-right-to-bracket"></i> Login</a></li>
+                <li><a href="register.html"><i class="fa-solid fa-user-plus"></i> Register</a></li>
+            </ul>
+            <div class="socials"><i class="fa-brands fa-facebook"></i><i class="fa-brands fa-instagram"></i><i class="fa-brands fa-pinterest"></i><i class="fa-brands fa-twitter"></i></div>
+        </nav>
+    </header>
+    <main>
+        <section class="container-about">
+            <article><h1 class="section-title">Rreth Nesh</h1>
+            <p>
+                Në BeautyGlow, ne besojmë në fuqizimin e individëve përmes bukurisë. 
+                Jemi të angazhuar për qëndrueshmërinë, praktikat pa dhunë ndaj kafshëve 
+                dhe krijimin e një përvoje bukurie gjithëpërfshirëse për të gjithë.
+            </p>
+            <a href="shop.html" class="btn">Shfletoni koleksionin tonë</a>
+        </article>
+        <div class="slider">
+            <div class="slides">
+                <img src="Foto/ekipi1.png" alt="ekipi">
+                <img src="Foto/ekipi2.png" alt="ekipi">
+                <img src="Foto/ekipi3.png" alt="ekipi">
+                
+            </div>
+            <button class="prev"><</button>
+            <button class="next">></button>
+        </div>
+        </section>
+    </main>
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+    console.log("JS punon");
+    const slides = document.querySelector(".slides");
+    const prev = document.querySelector(".prev");
+    const next = document.querySelector(".next");
+    console.log(slides, prev, next);
+
+    let index = 0;
+    const total = slides.querySelectorAll("img").length;
+
+    function leviz(d) {
+        index = (index + d + total) % total;
+        slides.style.transform = "translateX(-" + index * 450 + "px)";
+    }
+
+    prev.addEventListener("click", function () { leviz(-1); });
+    next.addEventListener("click", function () { leviz(1); });
+    setInterval(function () { leviz(1); }, 3000);
+});
+</script>
+</body>
+</html>
