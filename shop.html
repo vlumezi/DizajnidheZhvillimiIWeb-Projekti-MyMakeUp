@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeautyGlow | Shop</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeautyGlow</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav>
+        <div class="nav" aria-label="Menuja kryesore">
+            <!-- Logo -->
+            <a href="index.html" class="logo">BeautyGlow</a>
+            <button class="menu-btn" aria-label="Hap menune"></button>
+              <ul class="nav-links">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="shop.html"><i class="fa-solid fa-shop"></i> Shop</a></li>
+                <li><a href="about.html"><i class="fa-solid fa-users"></i> About Us</a></li>
+                <li><a href="login.html"><i class="fa-solid fa-right-to-bracket"></i> Login</a></li>
+                <li><a href="register.html"><i class="fa-solid fa-user-plus"></i> Register</a></li>
+            </ul>
+            <div class="socials"><i class="fa-brands fa-facebook"></i><i class="fa-brands fa-instagram"></i><i class="fa-brands fa-pinterest"></i><i class="fa-brands fa-twitter"></i></div>
+        </nav>
+    </header>
+   <main>
+    <section class="container"><br>
+        <h1 class="section-title">Shop</h1><br><br>
+        <div class="cards">
+            <article class="card">
+                <img src="Foto/fondatina_1.jpg" alt="fondatina">
+                <h3>Fondatinë me Shkëlqim Rrezatues</h3>
+                <p>Një fondatinë e butë dhe rrezatuese për një lëkurë të përsosur.</p>
+                <a href="#" class="btn" onclick="hapProdukt(event, 'Fondatinë me Shkëlqim Rrezatues', 'Një fondatinë e butë dhe rrezatuese për një lëkurë të përsosur.', '19.99€', 'Foto/fondatina_1.jpg')">View Product</a>
+            </article>
+
+            <article class="card">
+                <img src="Foto/buzekuqe.jpeg" alt="lipstick">
+                <h3>Buzëkuq Mat i Përkryer </h3>
+                <p>Buzëkuq mat me qëndrueshmëri të gjatë dhe komod në nuanca të gjalla.</p>
+                <a href="#" class="btn" onclick="hapProdukt(event, 'Buzëkuq Mat i Përkryer', 'Buzëkuq mat me qëndrueshmëri të gjatë dhe komod në nuanca të gjalla.', '9.99€', 'Foto/buzekuqe.jpeg')">View Product</a>            </article>
+        
+            <article class="card">
+                <img src="Foto/paletesysh.jpg" alt="eyeshadow">
+                <h3>Paletë Hijesh për Sy</h3>
+                <p>Ngjyra sysh me pigment të pasur për një aplikim të butë dhe të njëtrajtshëm.</p>
+                <a href="#" class="btn" onclick="hapProdukt(event, 'Paletë Hijesh për Sy', 'Ngjyra sysh me pigment të pasur për një aplikim të butë dhe të njëtrajtshëm.', '24.99€', 'Foto/paletesysh.jpg')">View Product</a>
+            </article>
+        
+             <article class="card">
+                <img src="Foto/serum.webp" alt="serum">
+                <h3>Serum për Fytyrë me Shkëlqim</h3>
+                <p>Serum i lehtë për një pamje të rehatshme dhe të shëndetshme.</p>
+                <a href="#" class="btn" onclick="hapProdukt(event, 'Serum për Fytyrë me Shkëlqim', 'Serum i lehtë për një pamje të rehatshme dhe të shëndetshme.', '15.99€', 'Foto/serum.webp')">View Product</a>
+            </article>           
+        </div>
+
+        <div id="produkti" class="product-popup">
+            <div class="product-content">
+                <span onclick="mbyllProdukt()" class="close">&times;</span>
+                <img id="fotoProduktit">
+                <h2 id="emriProduktit"></h2>
+                <p id="pershkrimiProduktit"></p>
+                <h3 id="cmimiProduktit"></h3>
+                 <button class="btn" onclick="mbyllProdukt()">Close</button>
+            </div>
+        </div>
+    </section>
+   </main>
+<script src="script.js"></script>
+
+
+</body>
+</html>

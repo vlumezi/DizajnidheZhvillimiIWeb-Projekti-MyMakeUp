@@ -301,3 +301,93 @@ form {
 .btn:hover {
     background-color: #ff5fb0;
 }
+<<<<<<< HEAD
+=======
+
+/* Cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card {
+    flex: 1 1 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #222;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 18px;
+}
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    background-color: #333;
+}
+.card h3 {
+    color: white;
+    padding: 0 12px;
+}
+.card .btn {
+    align-self: center;
+    display: inline-block;
+    background: #f8a5d2;
+    color: #111;
+    padding: 12px 20px;
+    border-radius: 25px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: auto;
+}
+.card-btn:hover {
+    background: #ff5fb0;
+}
+.product-popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.product-content {
+    background: #222;
+    padding: 25px;
+    width: 350px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+}
+
+.product-content img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product-content h2 {
+    margin: 12px 0;
+}
+
+.product-content h3 {
+    margin: 15px;
+    color: #f8a5d2;
+}
+
+.close {
+    position: absolute;
+    right: 15px;
+    top: 5px;
+    font-size: 28px;
+    cursor: pointer;
+}
+>>>>>>> daa9c9221a2b1c4f694e6fd26fad88b6684145ad
