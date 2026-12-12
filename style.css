@@ -301,9 +301,6 @@ form {
 .btn:hover {
     background-color: #ff5fb0;
 }
-<<<<<<< HEAD
-=======
-
 /* Cards */
 .cards {
     display: flex;
@@ -390,4 +387,3 @@ form {
     font-size: 28px;
     cursor: pointer;
 }
->>>>>>> daa9c9221a2b1c4f694e6fd26fad88b6684145ad

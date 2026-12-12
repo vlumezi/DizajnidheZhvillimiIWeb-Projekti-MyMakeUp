@@ -1,13 +1,8 @@
 // Register
 document.getElementById('registerForm').addEventListener('submit', (e) => {
     e.preventDefault();
-    const mesazhi = document.getElementById('formMesazhi');
-    mesazhi.textContent = 'Regjistrimi u krye me sukses!';
-    mesazhi.style.color = '#8be28b';
-    e.target.reset();
+   window.location.href = "index.html";
 });
-<<<<<<< HEAD
-=======
 function hapProdukt(event, emri, pershkrimi, cmimi, foto) {
     event.preventDefault();
 
@@ -21,4 +16,3 @@ function hapProdukt(event, emri, pershkrimi, cmimi, foto) {
 function mbyllProdukt() {
     document.getElementById("produkti").style.display = "none";
 }
->>>>>>> daa9c9221a2b1c4f694e6fd26fad88b6684145ad
