@@ -1,8 +1,14 @@
 // Register
-document.getElementById('registerForm').addEventListener('submit', (e) => {
-    e.preventDefault();
-   window.location.href = "index.html";
-});
+const registerForm = document.getElementById('registerForm');
+
+if (registerForm) {
+    registerForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        window.location.href = "index.html";
+    });
+}
+
+
 function hapProdukt(event, emri, pershkrimi, cmimi, foto) {
     event.preventDefault();
 
@@ -16,3 +22,16 @@ function hapProdukt(event, emri, pershkrimi, cmimi, foto) {
 function mbyllProdukt() {
     document.getElementById("produkti").style.display = "none";
 }
+
+// Klientet
+document.addEventListener('DOMContentLoaded', () => {
+    const klientetCards = document.querySelector('.container-klientet .cards');
+
+    if (klientetCards) {
+        [...klientetCards.children].forEach(card => {
+            const kopje = card.cloneNode(true);
+            kopje.setAttribute('aria-hidden', 'true');
+            klientetCards.appendChild(kopje);
+        });
+    }
+});
