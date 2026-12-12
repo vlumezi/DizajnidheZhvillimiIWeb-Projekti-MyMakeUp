@@ -353,26 +353,39 @@ form {
 }
 /* Hero */
 .hero {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url('Foto/foto2.jpg') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 600px;
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
     text-align: center;
-    gap: 18px;
-    min-height: 500px;
-    padding: 20px;
-    background-image: url(Foto/foto2.jpg);
-    background-size: cover;
-    background-position: center;
-    background-color: #222;
+    padding: 30px;
+    
 }
-.hero h1 {
+.hero-content {
+    max-width: 700px;
+
+}
+.hero-content h1 {
     color: white;
-    font-size: 58px;
+    font-size: 50px;
     text-transform: uppercase;
+    margin-bottom: 20px;
 }
-.hero p {
+.hero-content p {
+    color: white;
+    font-size: 18px;
     max-width: 520px;
+    width: 100%;
+    text-align: center;
+    opacity: 0.8;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
 }
 .btn {
     display: inline-block;
