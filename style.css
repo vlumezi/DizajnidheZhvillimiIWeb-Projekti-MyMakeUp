@@ -173,6 +173,17 @@ li {
     animation-play-state: paused; 
 }
 
+/* Map */
+.container.map {
+    max-width: 900px;
+    margin: 25px auto;
+}
+.container.map iframe {
+    width: 100%;
+    height: 350px;
+    border: none;
+    border-radius: 10px;
+}
 /* Foto */
 .slider {
     width: 450px;
