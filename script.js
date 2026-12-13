@@ -48,3 +48,26 @@ window.addEventListener('load', () => {
         }, 200);
     }
 });
+//oferta 
+
+let numriOfertes = 0;
+
+function ndryshoOferta(drejtimi) {
+    let ofertat = document.querySelectorAll(".oferta");
+
+    if (ofertat.length == 0) return;
+
+    ofertat[numriOfertes].classList.remove("active");
+
+    numriOfertes += drejtimi;
+
+    if (numriOfertes >= ofertat.length) {
+        numriOfertes = 0;
+    }
+
+    if (numriOfertes < 0) {
+        numriOfertes = ofertat.length - 1;
+    }
+
+    ofertat[numriOfertes].classList.add("active");
+}

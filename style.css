@@ -559,3 +559,48 @@ form {
 .produkti p {
     margin-bottom: 20px;
 }
+/*oferta*/
+.ofertat {
+    text-align: center;
+    padding: 60px 20px;
+    background: #222;
+}
+
+.ofertat h2 {
+    color: #f8a5d2;
+    margin-bottom: 30px;
+}
+
+.oferta-container {
+    max-width: 600px;
+    margin: auto;
+}
+
+.oferta {
+    display: none;
+    padding: 40px 20px;
+    background: #1a1a1a;
+    border-radius: 10px;
+}
+
+.oferta.active {
+    display: block;
+}
+
+.oferta h3 {
+    color: #f8a5d2;
+    margin-bottom: 15px;
+}
+
+.oferta-buttons {
+    margin-top: 20px;
+}
+
+.oferta-buttons button {
+    background: #f8a5d2;
+    border: none;
+    padding: 10px 18px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
