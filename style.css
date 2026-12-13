@@ -604,3 +604,40 @@ form {
     cursor: pointer;
     border-radius: 5px;
 }
+/*footer*/
+.footer {
+    background: #141414;
+    text-align: center;
+    padding: 40 20;
+}
+.footer h2{
+    color:#f8a5d2 ;
+    margin-bottom: 10;
+
+}
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.footer-links a:hover {
+    color: #f8a5d2;
+}
+
+.footer-socials a {
+    color: #f8a5d2;
+    font-size: 22px;
+    margin: 10px;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #aaa;
+} 
+
