@@ -355,7 +355,7 @@ form {
 .hero {
     background:
         linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
-        url('Foto/foto2.jpg') no-repeat center center;
+        url('../foto/foto2.jpg') no-repeat center center;
     background-size: cover;
     background-attachment: fixed;
     min-height: 600px;
