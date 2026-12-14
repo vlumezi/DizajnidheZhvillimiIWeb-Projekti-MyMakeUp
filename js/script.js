@@ -12,9 +12,9 @@ function hapProdukt(event, emri, pershkrimi, cmimi, foto) {
     event.preventDefault();
 
     document.getElementById("produkti").style.display = "flex";
-    document.getElementById("emriProduktit").innerHTML = emri;
-    document.getElementById("pershkrimiProduktit").innerHTML = pershkrimi;
-    document.getElementById("cmimiProduktit").innerHTML = cmimi;
+    document.getElementById("emriProduktit").textContent = emri;
+    document.getElementById("pershkrimiProduktit").textContent = pershkrimi;
+    document.getElementById("cmimiProduktit").textContent = cmimi;
     document.getElementById("fotoProduktit").src = foto;
 }
 
