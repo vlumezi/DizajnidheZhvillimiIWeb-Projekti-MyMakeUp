@@ -9,111 +9,142 @@
 </head>
 <body>
      <header class="site-header">
-        <nav>
-        <div class="nav" aria-label="Menuja kryesore">
-            <!-- Logo -->
+    <nav aria-label="Menuja kryesore">
+        <div class="nav">
             <a href="index.html" class="logo">BeautyGlow</a>
-            <button class="menu-btn" aria-label="Hap menune"></button>
-              <ul class="nav-links">
+
+            <button class="menu-btn" aria-label="Hap menune">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links">
                 <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
                 <li><a href="shop.html"><i class="fa-solid fa-shop"></i> Shop</a></li>
                 <li><a href="about.html"><i class="fa-solid fa-users"></i> About Us</a></li>
                 <li><a href="login.html"><i class="fa-solid fa-right-to-bracket"></i> Login</a></li>
                 <li><a href="register.html"><i class="fa-solid fa-user-plus"></i> Register</a></li>
             </ul>
-            <div class="socials"><i class="fa-brands fa-facebook"></i><i class="fa-brands fa-instagram"></i><i class="fa-brands fa-pinterest"></i><i class="fa-brands fa-twitter"></i></div>
-        </nav>
-    </header>
-    <main class="pjesa-kryesore">
-        <section class="forma">
-            <h1>Regjistrohu</h1>
-            <form id="registerForm">
-                <div class="grupi">
-                    <label for="name">Emri dhe mbiemri</label>
-                    <input type="text" id="name" name="name" placeholder="Emri Mbiemri" required>
-                </div>
 
-                <div class="grupi">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" placeholder="emri@email.com" required>
-                </div>
+            <div class="socials">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-pinterest"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+        </div>
+    </nav>
+</header>
+    
+<main class="pjesa-kryesore">
+    <section class="forma">
+        <h1>Regjistrohu</h1>
 
-                <div class="grupi">
-                    <label for="city">Qyteti</label>
-                    <select name="city" id="city" required>
-                        <option value="">Zgjidhe qytetin</option>
-                        <option value="Prishtine">Prishtine</option>
-                        <option value="Prizren">Prizren</option>
-                        <option value="Peje">Peje</option>
-                        <option value="Gjakove">Gjakove</option>
-                        <option value="Ferizaj">Ferizaj</option>
-                        <option value="Tjeter">Tjeter</option>
-                    </select>
-                </div>
+        <form id="registerForm">
 
-                <div class="grupi">
-                    <label for="skin">Lloji i lekures</label>
-                    <select name="skin" id="skin">
-                        <option value="Normale">Normale</option>
-                        <option value="E thate">E thate</option>
-                        <option value="Yndyrore">Yndyrore</option>
-                        <option value="Mikse">Mikse</option>
-                    </select>
-                </div>
+            <div class="grupi">
+                <label for="name">Emri dhe mbiemri</label>
+                <input type="text" id="name" name="name" placeholder="Emri Mbiemri" required>
+            </div>
 
-                <div class="grupi">
-                    <label><input type="radio" name="gender" value="Femer" required>Femer</label>
-                    <label><input type="radio" name="gender" value="Mashkull" required>Mashkull</label>
-                    <label><input type="radio" name="gender" value="Tjeter" required>Tjeter</label>
-                </div>
+            <div class="grupi">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="emri@email.com" required>
+            </div>
 
-                <div class="grupi">
-                    <label for="password">Fjalkalimi</label>
-                    <div class="pass">
+            <div class="grupi">
+                <label for="city">Qyteti</label>
+                <select name="city" id="city" required>
+                    <option value="">Zgjidhe qytetin</option>
+                    <option value="Prishtine">Prishtine</option>
+                    <option value="Prizren">Prizren</option>
+                    <option value="Peje">Peje</option>
+                    <option value="Gjakove">Gjakove</option>
+                    <option value="Ferizaj">Ferizaj</option>
+                    <option value="Tjeter">Tjeter</option>
+                </select>
+            </div>
+
+            <div class="grupi">
+                <label for="skin">Lloji i lekures</label>
+                <select name="skin" id="skin">
+                    <option value="Normale">Normale</option>
+                    <option value="E thate">E thate</option>
+                    <option value="Yndyrore">Yndyrore</option>
+                    <option value="Mikse">Mikse</option>
+                </select>
+            </div>
+
+            <div class="grupi">
+                <div class="radio-group">
+                    <span>Gjinia</span>
+                    <label><input type="radio" name="gender" value="Femer" required> Femer</label>
+                    <label><input type="radio" name="gender" value="Mashkull"> Mashkull</label>
+                    <label><input type="radio" name="gender" value="Tjeter"> Tjeter</label>
+                </div>
+            </div>
+
+            <div class="grupi">
+                <label for="password">Fjalkalimi</label>
+                <div class="pass">
                     <input type="password" id="password" name="password" placeholder="Shkruaj Fjalekalimin" required minlength="6">
-                    </div>
                 </div>
-                <div class="grupi">
-                    <div class="kushtet">
-                        <label for="terms">I pranoj kushtet e perdorimit</label>
-                        <input type="checkbox" id="terms" required>
-                    </button>
-                    </div>
+            </div>
+
+            <div class="grupi">
+                <div class="kushtet">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I pranoj kushtet e perdorimit</label>
                 </div>
-
-                <button type="submit" class="butoni">Regjistrohu</button>
-                <p id="formMesazhi" class="mesazhi"></p>
-                </form>
-                <p class="hyrja">Ke llogari? <a href="login.html">Hyr ketu!</a></p>
-            </section>
-        </main>
-
-        <!--footer -->
-        <footer class="site-footer">
-             <div class="footer-inner">
-                <section>
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="shop.html">Shop</a></li>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </section>
-
-                <section>
-                    <h3>Follow Us</h3>
-                    <div class="socials">
-                        <a href="https://www.facebook.com/cosmeticsperla04/"><i class="fa-brands fa-facebook"></i></a>
-                        <a href="https://www.instagram.com/perla.beautycenter/reels/?hl=en"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="https://www.pinterest.com/beautyglow/"><i class="fa-brands fa-pinterest"></i></a>
-                        <a href="https://x.com/beautyglow"><i class="fa-brands fa-twitter"></i></a>
-                    </div>          
             </div>
-            </section>
-                <p class="copyright">&copy; 2026 BeautyGlow. Të gjitha të drejtat e rezervuara.</p>
+
+            <button type="submit" class="butoni">Regjistrohu</button>
+
+            <p id="formMesazhi" class="mesazhi"></p>
+
+        </form>
+
+        <p class="hyrja">
+            Ke llogari? <a href="login.html">Hyr ketu!</a>
+        </p>
+
+    </section>
+</main>
+
+
+<!-- Footer -->
+<footer class="site-footer">
+
+    <div class="footer-inner">
+
+        <section>
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Follow Us</h3>
+
+            <div class="socials">
+                <a href="https://www.facebook.com/cosmeticsperla04/"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/perla.beautycenter/reels/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.pinterest.com/beautyglow/"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="https://x.com/beautyglow"><i class="fa-brands fa-twitter"></i></a>
             </div>
-        </footer>
+
+        </section>
+
+        <p class="copyright">
+            &copy; 2026 BeautyGlow. Të gjitha të drejtat e rezervuara.
+        </p>
+
+    </div>
+
+</footer>
 <script src="script.js"></script>
 </body>
 </html>

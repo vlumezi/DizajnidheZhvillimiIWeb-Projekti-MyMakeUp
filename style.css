@@ -6,7 +6,7 @@
 body{
     font-family: "Segoe UI", Arial, sans-serif;
     background: #1a1a1a;
-    color: #eeeeee;
+    color: white;
     line-height: 26px;   /*hapsira mes rreshtave*/
 }
 a {
@@ -54,6 +54,7 @@ li {
 .nav-links a:hover {
     color: #f8a5d2;
 }
+
 /* Butoni*/
 .menu-btn {
     display: none;
@@ -105,6 +106,7 @@ li {
     font-size: 32px;
     margin-bottom: 24px;
 }
+
 /* Klientet */
 .container-klientet {
     overflow: hidden;
@@ -137,13 +139,13 @@ li {
     box-shadow: 0 5px 15px rgb(0, 0, 0, 0.3);
 }
 .container-klientet .card img {
-     width: 100px;
+    width: 100px;
     height: 100px;
     border-radius: 50%;
     object-fit: cover;
 }
 .container-klientet .card p {
-    color: #dddddd;
+    color: white;
     font-size: 15px;
     line-height: 24px;
 }
@@ -151,12 +153,6 @@ li {
 .container-klientet .card h3 {
     color: #f8a5d2;
     font-size: 18px;
-}
-.card {
-    display: flex;
-    flex-direction: column;
-}
-.card h3 {
     margin-top: auto;
 }
 @keyframes leviz {
@@ -184,6 +180,7 @@ li {
     border: none;
     border-radius: 10px;
 }
+
 /* Foto */
 .slider {
     width: 450px;
@@ -223,6 +220,7 @@ li {
 .next {
     right: 10px;
 }
+
 /* REGISTER */
 .forma {
     max-width: 460px;
@@ -251,7 +249,7 @@ form {
 .grupi label,
 .kushtet label {
     font-size: 0.9rem;
-    color: #eee;
+    color: white;
 }
 .grupi input[type="text"],
 .grupi input[type="email"],
@@ -262,7 +260,7 @@ form {
     border-radius: 8px;
     border: 1px solid #444;
     background: #2c2c2c;
-    color: #fff;
+    color: white;
     font: inherit;
 }
 .grupi input:focus,
@@ -320,7 +318,7 @@ form {
     width: 100%;
     padding: 10px 20px;
     background: #f8a5d2;
-    color: #111;
+    color: black;
     font-weight: 700;
     text-transform: uppercase;
     font-size: 14px;
@@ -351,7 +349,9 @@ form {
     color: #f8a5d2;
     text-decoration: underline;
 }
+
 /* Hero */
+
 .hero {
     background:
         linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
@@ -403,7 +403,9 @@ form {
 .btn:hover {
     background-color: #ff5fb0;
 }
+
 /* Cards */
+
 .cards {
     display: flex;
     flex-wrap: wrap;
@@ -441,9 +443,12 @@ form {
     font-weight: bold;
     margin-top: auto;
 }
-.card-btn:hover {
+.card .btn:hover {
     background: #ff5fb0;
 }
+
+/* Produkti*/
+
 .product-popup {
     display: none;
     position: fixed;
@@ -489,7 +494,9 @@ form {
     font-size: 28px;
     cursor: pointer;
 }
+
 /* Loading */
+
 #loading-screen {
     position: fixed;
     top: 0;
@@ -519,7 +526,9 @@ form {
         transform: rotate(360deg);
     }
 }
+
 /*produktet*/
+
 .produktet {
     text-align: center;
     padding: 60px 30px;
@@ -559,7 +568,9 @@ form {
 .produkti p {
     margin-bottom: 20px;
 }
+
 /*oferta*/
+
 .ofertat {
     text-align: center;
     padding: 60px 20px;
@@ -568,7 +579,7 @@ form {
 
 .ofertat h1 {
     color: #f8a5d2;
-    margin-bottom: 35x;
+    margin-bottom: 35px;
     
 }
 
@@ -582,7 +593,7 @@ form {
     padding: 40px 20px;
     background: #1a1a1a;
     border-radius: 15px;
-    box-shadow: 0 5 15 rgba(248,165,210,0.2)
+    box-shadow: 0 5px 15px rgba(248,165,210,0.2)
 }
 
 .oferta.active {
@@ -590,18 +601,15 @@ form {
 }
 
 .oferta img {
-    display: block;
-    margin: 0 auto;
     width: 400px;
     height: 270px;
     object-fit: cover;
-    display: block;
     margin: 0 auto;
     border-radius: 10px;
 }
 .oferta h3 {
     color: #f8a5d2;
-    margin: 20px 0 10;
+    margin: 20px 0 10px;
 }
 .oferta p {
     color: white;
@@ -621,7 +629,9 @@ form {
 .oferta-buttons button:hover {
     background: white;
 }
-/* ===== Footer ===== */
+
+/* Footer  */
+
 .site-footer {
     background-color: #141414;
     color: white;
@@ -682,6 +692,7 @@ form {
 }
 
 /* MAP */
+
 .map iframe {
     display: block;
     width: 100%;
@@ -690,11 +701,9 @@ form {
     margin: 0 auto;
     border: none;
 }
-.copyright {
-    width: 100%;
-    text-align: right;
-}
+
 /* Scroll to top button */
+
 .to-top {
     position: fixed;
     bottom: 20px;
