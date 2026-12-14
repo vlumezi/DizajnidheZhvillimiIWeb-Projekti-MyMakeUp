@@ -71,3 +71,12 @@ function ndryshoOferta(drejtimi) {
 
     ofertat[numriOfertes].classList.add("active");
 }
+
+//Shigjeta
+const toTopButton = document.querySelector('.to-top');
+if (toTopButton) {
+    toTopButton.addEventListener('click', (e) => {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+}   
