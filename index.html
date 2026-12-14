@@ -114,9 +114,9 @@
         </section>
         <!-- oferta -->
          <section class="ofertat">
-            <h1>Oferta Eksluzive Sezonale </h1>
+            <h1>Oferta Eksluzive Sezonale </h1><br>
             <div class="oferta-container">
-            <div class="oferta">
+            <div class="oferta active">
              <img src="Foto/30off.jpg">
              <h3>30% Zbritje </h3> 
            
@@ -137,7 +137,7 @@
             </div>
             <div class="oferta-buttons">
                 <button onclick="ndryshoOferta(-1)">&#10094;</button>
-                <button onclick="ndryshoOferta(-1)">&#10095;</button>
+                <button onclick="ndryshoOferta(1)">&#10095;</button>
            </div>
          </section>
         <!-- Lokacioni -->
@@ -146,32 +146,39 @@
             <div class="container map">
                 <iframe title="Lokacioni" src="https://www.google.com/maps?q=Prizren&output=embed" loading="lazy"></iframe>
             </div>
+        </div>
          </section>
     </main>
-    <!--footer -->
-    <footer class="footer">
-    <div class="footer-content "> 
-        <h2>BeautyGlow</h2>
-        <p>Beauty begins with confidence.</p>
-        <div class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="shop.html">Shop</a>
-            <a href="about.html">About us </a>
-            
+    <!--footer -->>
 
-    </div>
-    <div>
-        <a href="#"><i class="fa-brands fa-facebook"></i></a>
-            <a href="#"><i class="fa-brands fa-instagram"></i></a>
-            <a href="#"><i class="fa-brands fa-pinterest"></i></a>
-            <a href="#"><i class="fa-brands fa-twitter"></i></a>
-    </div>
-  <p class="copyright">
-            &copy; 2026 BeautyGlow.
-        </p>
-    </div>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <section>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </section>
 
+            <section>
+                <h3>Follow Us</h3>
+                <div class="socials">
+            <a href="https://www.facebook.com/cosmeticsperla04/"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/perla.beautycenter/reels/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.pinterest.com/beautyglow/"><i class="fa-brands fa-pinterest"></i></a>
+            <a href="https://x.com/beautyglow"><i class="fa-brands fa-twitter"></i></a>
+    </div> </div>
+            </section>
+
+         <p class="copyright">&copy; 2026 BeautyGlow. Të gjitha të drejtat e rezervuara.</p>
+        </div>
     </footer>
+
+</body>
+</html>
 
     <!-- Loading -->
      <div id="loading-screen">
@@ -179,6 +186,11 @@
     </div>
     <script src="script.js" defer></script>
     <script src="login.js"></script>
+    <!-- Scroll to top button -->
+    <button id="toTop" aria-label="Scroll to top">&#8679;</button>
+    <script src="js/menu.js"></script>
+    <script src="js/slider.js"></script>
+
     </body>
 </html>
 
