@@ -8,7 +8,6 @@ if (registerForm) {
     });
 }
 
-
 function hapProdukt(event, emri, pershkrimi, cmimi, foto) {
     event.preventDefault();
 
